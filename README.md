@@ -2,6 +2,8 @@
 
 A free QR code generator that works fully offline. Type any text or URL, watch the code appear live, and download it as a PNG.
 
+Try it live: https://rohan-rusho.github.io/qr-code-generator/
+
 ## Features
 
 - **Text / URL input** — live QR rendering as you type
